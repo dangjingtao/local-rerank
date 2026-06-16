@@ -1,0 +1,17 @@
+--find-links https://download.pytorch.org/whl/cu118
+--extra-index-url https://pypi.tuna.tsinghua.edu.cn/simple
+
+# CUDA wheels（版本与 cu118 对齐）
+torch==2.0.1+cu118
+torchvision==0.15.2+cu118
+torchaudio==2.0.2+cu118
+
+# rerank 服务需要
+fastapi>=0.95
+uvicorn[standard]>=0.22
+pydantic>=2.0
+transformers>=4.37
+accelerate
+sentencepiece
+huggingface_hub
+python-multipart
